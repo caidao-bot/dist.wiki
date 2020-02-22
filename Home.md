@@ -4,5 +4,5 @@
 * 同时支持多个靠谱的网络协议和引擎混合切换，智能路由自动选择最佳联通性和速度
 * 每一台设备都与其对应的独享服务器有唯一的密钥和不断变化的通信协议，没有重复的流量特征
 #### 下载地址：
-* windows : &nbsp;&nbsp;<a href="https://github.com/caidao-bot/dist/raw/master/setup/caidao_win.zip">点此下载</a> &nbsp;&nbsp; (支持Win7 / Win10，64位系统)
-* Mac     : &nbsp;&nbsp;<a href="https://github.com/caidao-bot/dist/raw/master/setup/caidao_mac.zip">点此下载</a> &nbsp;&nbsp; (支持MacOS 10.14​以上)
+* Windows : &nbsp;&nbsp;<a href="https://github.com/caidao-bot/dist/raw/master/setup/caidao_win.zip">点此下载</a> &nbsp;&nbsp; (支持Win7 / Win10，64位系统)
+* Mac     : &nbsp;&nbsp;<a href="https://github.com/caidao-bot/dist/raw/master/setup/caidao_mac.zip">点此下载</a> &nbsp;&nbsp; (支持MacOS 10.12​以上)
