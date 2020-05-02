@@ -3,5 +3,5 @@
 * 单账户多设备可以同时使用，充分享用带宽和流量，最大化你和同事、朋友的付费账号价值
 * 同时支持多个靠谱的网络协议和引擎混合切换，智能路由自动选择最佳联通性和速度
 #### 下载地址：
-* Windows : &nbsp;&nbsp;<a href="https://github.com/caidao-bot/dist/raw/master/setup/caidao_win.zip">点此下载</a> &nbsp;&nbsp;<a href="https://yadi.sk/d/7ifIZXFcJH-_Qg">备用下载地址</a>&nbsp;&nbsp; (支持Win7 / Win8 / Win10，64位系统)
-* Mac     : &nbsp;&nbsp;<a href="https://github.com/caidao-bot/dist/raw/master/setup/caidao_mac.zip">点此下载</a> &nbsp;&nbsp; <a href="https://yadi.sk/d/rMZ4mXRZKYdACQ">备用下载地址</a>&nbsp;&nbsp;(支持MacOS 10.12​以上)
+* Windows : &nbsp;&nbsp;<a href="https://github.com/caidao-bot/dist/raw/master/setup/caidao_win.zip">点此下载</a> &nbsp;&nbsp;<a href="https://yadi.sk/d/7ifIZXFcJH-_Qg" target="_blank">备用下载地址</a>&nbsp;&nbsp; (支持Win7 / Win8 / Win10，64位系统)
+* Mac     : &nbsp;&nbsp;<a href="https://github.com/caidao-bot/dist/raw/master/setup/caidao_mac.zip">点此下载</a> &nbsp;&nbsp; <a href="https://yadi.sk/d/rMZ4mXRZKYdACQ" target="_blank">备用下载地址</a>&nbsp;&nbsp;(支持MacOS 10.12​以上)
