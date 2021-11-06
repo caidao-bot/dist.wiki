@@ -6,7 +6,7 @@
 
 #### 下载地址：
 
-* Windows : &nbsp;&nbsp;<a href="https://cdn.jsdelivr.net/gh/caidao-bot/dist/setup/caidao_win.zip">高速下载</a>&nbsp;&nbsp;<a href="https://github.com/caidao-bot/dist/raw/master/setup/caidao_win.zip">备用地址</a> &nbsp;&nbsp; (支持Win7以上，64位系统)
+* Windows : &nbsp;&nbsp;<a href="https://caidao.ca/caidao_win.zip">下载地址</a>&nbsp;&nbsp;<a href="https://cdn.jsdelivr.net/gh/caidao-bot/dist/setup/caidao_win.zip">备用地址1</a>&nbsp;&nbsp;<a href="https://github.com/caidao-bot/dist/raw/master/setup/caidao_win.zip">备用地址2</a> &nbsp;&nbsp; (支持Win7以上，64位系统)
 
 
-* Mac     : &nbsp;&nbsp;<a href="https://cdn.jsdelivr.net/gh/caidao-bot/dist/setup/caidao_mac.zip">高速下载</a>&nbsp;&nbsp;<a href="https://github.com/caidao-bot/dist/raw/master/setup/caidao_mac.zip">备用地址</a> &nbsp;&nbsp;(支持MacOS 10.12​以上)
+* Mac     : &nbsp;&nbsp;<a href="https://caidao.ca/caidao_mac.zip">下载地址</a>&nbsp;&nbsp;<a href="https://cdn.jsdelivr.net/gh/caidao-bot/dist/setup/caidao_mac.zip">备用地址1</a>&nbsp;&nbsp;<a href="https://github.com/caidao-bot/dist/raw/master/setup/caidao_mac.zip">备用地址2</a> &nbsp;&nbsp;(支持MacOS 10.12​以上)
